@@ -1,0 +1,11 @@
+[package]
+name = "cyb-browser"
+version = "0.1.0"
+edition = "2024"
+description = "CybBrowser component of the cybOS ecosystem"
+repository = "https://github.com/c1cad4/CybBrowser"
+publish = false
+
+[dependencies]
+ureq = "3"
+cyb-web = { path = "../cybweb" }

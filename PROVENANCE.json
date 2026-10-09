@@ -1,0 +1,11 @@
+{
+  "upstream": "c1cad4/CybOS-demo",
+  "base_commit": "dddcd76d76bf1f8d26b07e3a761908bc1ea7966b",
+  "note": "Includes locally verified fixes authorized during cloud setup. Files now maintained in this repository.",
+  "files": [
+    {
+      "source": "src/network/browser.rs",
+      "sha256": "577bf8c84a6ceb61749e238bab942b28016bb0239f04c491ed764e00fe05c1bf"
+    }
+  ]
+}
